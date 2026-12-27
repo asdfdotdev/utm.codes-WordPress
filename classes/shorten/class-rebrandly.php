@@ -163,7 +163,7 @@ class Rebrandly implements \UtmDotCodes\Shorten {
 
 			if ( ! isset( $response->errors ) ) {
 				$domains = array_map(
-					function( $domain ) {
+					function ( $domain ) {
 						$is_active    = $domain->active;
 						$dns_verified = ( 'verified' === $domain->status->dns );
 

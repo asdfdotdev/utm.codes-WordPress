@@ -1,18 +1,12 @@
-<p align="center" style="padding-bottom:20px"><img src="img/utm-dot-codes-logo.png" width="400"></p><p>&nbsp;</p>
+# utm.codes - WordPress
 
-[![PHPUnit Tests Nightly (8.x)](https://github.com/asdfdotdev/utm.codes/workflows/PHPUnit%20Tests%20Nightly%20(8.x)/badge.svg)](https://github.com/asdfdotdev/utm.codes/actions)
-[![PHPUnit Tests (8.x)](https://github.com/asdfdotdev/utm.codes/workflows/PHPUnit%20Tests%20(8.x)/badge.svg)](https://github.com/asdfdotdev/utm.codes/actions)
-[![PHPUnit Tests (Legacy 8.x)](https://github.com/asdfdotdev/utm.codes/workflows/PHPUnit%20Tests%20(Legacy%208.x)/badge.svg)](https://github.com/asdfdotdev/utm.codes/actions)
-
-[![WordPress Plugin Rating](https://img.shields.io/wordpress/plugin/rating/utm-dot-codes)](https://wordpress.org/plugins/utm-dot-codes/)
-[![WordPress Plugin Active Installs](https://img.shields.io/wordpress/plugin/installs/utm-dot-codes)](https://wordpress.org/plugins/utm-dot-codes/)
-[![WordPress Plugin Downloads](https://img.shields.io/wordpress/plugin/dm/utm-dot-codes)](https://wordpress.org/plugins/utm-dot-codes/)
-
-
+[![PHPUnit Tests](https://img.shields.io/github/actions/workflow/status/asdfdotdev/utm.codes-WordPress/phpunit-tests-8.yml?style=for-the-badge&logo=github&logoColor=white&label=PHPUnit%20(8.x))](https://github.com/asdfdotdev/utm.codes-WordPress/actions)
+[![PHPUnit Tests](https://img.shields.io/github/actions/workflow/status/asdfdotdev/utm.codes-WordPress/phpunit-tests-nightly-8.yml?style=for-the-badge&logo=github&logoColor=white&label=PHPUnit%20Nightly%20(8.x))](https://github.com/asdfdotdev/utm.codes-WordPress/actions)
+[![PHPUnit Tests](https://img.shields.io/github/actions/workflow/status/asdfdotdev/utm.codes-WordPress/phpunit-tests-legacy-8.yml?style=for-the-badge&logo=github&logoColor=white&label=PHPUnit%20(Legacy%208.x))](https://github.com/asdfdotdev/utm.codes-WordPress/actions)
 
 Welcome to the developer repository for utm.codes, a WordPress plugin that makes creating analytics friendly marketing links quick and easy.
 
-For more information about this plugin [visit utm.codes](https://utm.codes).
+For more information about this plugin [visit utm.codes](https://utm.codes/wordpress).
 
 To download just the plugin (without the developer extras in this repo) check out [utm.codes on WordPress.org](https://wordpress.org/plugins/utm-dot-codes/).
 
@@ -20,8 +14,8 @@ To download just the plugin (without the developer extras in this repo) check ou
 
 ### Compatibility
 
-[![WordPress Compatibility](https://img.shields.io/badge/WordPress-6.4_to_7.1-blue.svg?logo=wordpress)](https://wordpress.org/)
-[![PHP Compatibility](https://img.shields.io/badge/PHP-7.4_to_8.4-%238892BF.svg?logo=php)](https://php.net/)
+[![WordPress Compatibility](https://img.shields.io/badge/WordPress-6.4%20--%207.2-0678BE?style=for-the-badge&logo=wordpress&logoColor=white)](https://www.drupal.org/)
+[![PHP Compatibility](https://img.shields.io/badge/PHP-7.4%20--%208.4-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net/)
 
 utm.codes is developed for, and tested with, platform versions covering [the majority of WordPress users](https://wordpress.org/about/stats/), including:
 

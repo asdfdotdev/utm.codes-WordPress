@@ -1,6 +1,6 @@
 {
   "name": "utm-dot-codes",
-  "version": "1.9.2",
+  "version": "1.9.3",
   "description": "A plugin that makes building analytics friendly links quick and easy.",
   "main": "index.js",
   "scripts": {
@@ -11,12 +11,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/asdfdotdev/utm.codes.git"
+    "url": "git+https://github.com/asdfdotdev/utm.codes-WordPress.git"
   },
   "author": "Chris Carlevato",
   "license": "GPL-2.0",
   "bugs": {
-    "url": "https://github.com/asdfdotdev/utm.codes/issues"
+    "url": "https://github.com/asdfdotdev/utm.codes-WordPress/issues"
   },
   "homepage": "https://utm.codes",
   "devDependencies": {

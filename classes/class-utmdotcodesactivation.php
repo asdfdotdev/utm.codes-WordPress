@@ -11,7 +11,6 @@
  * Implements activation and deactivation hooks for the utm.codes plugin
  */
 class UtmDotCodesActivation {
-
 	/**
 	 * UtmDotCodes_Activation constructor, adds (de)activation hooks for our plugin
 	 *
@@ -95,5 +94,4 @@ class UtmDotCodesActivation {
 		delete_option( UtmDotCodes::POST_TYPE . '_rebrandly_domains_active' );
 		delete_option( UtmDotCodes::POST_TYPE . '_rebrandly_domains_update' );
 	}
-
 }

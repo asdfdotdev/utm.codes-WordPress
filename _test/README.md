@@ -113,6 +113,6 @@ From the project root running the following command will test utm.codes for comp
 
 ## GitHub Actions
 
-All of these tests are [run from our GitHub repo](https://github.com/asdfdotdev/utm.codes/actions) where you can browse the test history and results.
+All of these tests are [run from our GitHub repo](https://github.com/asdfdotdev/utm.codes-WordPress/actions) where you can browse the test history and results.
 
 An even older history is [available at Travis CI](https://travis-ci.org/github/asdfdotdev/utm.codes/builds).
