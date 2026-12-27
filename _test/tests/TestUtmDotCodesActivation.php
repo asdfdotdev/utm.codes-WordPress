@@ -184,7 +184,7 @@ class TestUtmDotCodesActivation extends WP_Ajax_UnitTestCase {
 			$output = ob_get_flush();
 			ob_end_clean();
 		} catch ( Exception $exception ) {
-			$this->assertEquals( $exception->getMessage(), 'utm.codes plugin requires WordPress 5.1.0 or newer.' );
+			$this->assertEquals( $exception->getMessage(), 'utm.codes plugin requires WordPress 6.4.0 or newer.' );
 		}
 
 		$this->assertFalse( get_option( 'utmdc_version' ) );
