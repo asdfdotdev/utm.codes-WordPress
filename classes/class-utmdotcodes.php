@@ -251,7 +251,7 @@ class UtmDotCodes {
 		$contents = array_merge(
 			$contents,
 			array_map(
-				function( $key, $entry ) use ( $post ) {
+				function ( $key, $entry ) use ( $post ) {
 					$value = '';
 
 					if ( 'object' === gettype( $post ) ) {
@@ -438,7 +438,7 @@ class UtmDotCodes {
 				<p>
 					<?php
 						printf(
-							'%s <a href="https://github.com/asdfdotdev/utm.codes/wiki/Link-Formats" target="_blank">%s</a>',
+							'%s <a href="https://github.com/asdfdotdev/utm.codes-WordPress/wiki/Link-Formats" target="_blank">%s</a>',
 							esc_html__( 'Adding your own custom link formatting is easy with an API filter.', 'utm-dot-codes' ),
 							esc_html__( 'Visit our wiki for examples and to find out more.', 'utm-dot-codes' )
 						);
@@ -512,7 +512,7 @@ class UtmDotCodes {
 					$active_networks = get_option( self::POST_TYPE . '_social' );
 
 					array_map(
-						function( $key, $value ) use ( $active_networks ) {
+						function ( $key, $value ) use ( $active_networks ) {
 							printf(
 								'<label for="%1$s"><i class="%2$s"></i><input type="checkbox" name="%1$s" id="%1$s" %4$s/>%3$s</label>',
 								esc_html( self::POST_TYPE . '_social[' . $key . ']' ),
@@ -529,7 +529,7 @@ class UtmDotCodes {
 				<p>
 					<?php
 					printf(
-						'%s <a href="https://github.com/asdfdotdev/utm.codes/wiki/Social-Networks" target="_blank">%s</a>',
+						'%s <a href="https://github.com/asdfdotdev/utm.codes-WordPress/wiki/Social-Networks" target="_blank">%s</a>',
 						esc_html__( 'Adding your own custom network options is easy with an API filter.', 'utm-dot-codes' ),
 						esc_html__( 'Visit our wiki for examples and to find out more.', 'utm-dot-codes' )
 					);
@@ -594,7 +594,7 @@ class UtmDotCodes {
 							);
 
 							printf(
-								'<br><sup>[ %s <a href="https://github.com/asdfdotdev/utm.codes/wiki/Setup-&-Config" target="_blank">%s</a> ]</sup>',
+								'<br><sup>[ %s <a href="https://github.com/asdfdotdev/utm.codes-WordPress/wiki/Setup-&-Config" target="_blank">%s</a> ]</sup>',
 								esc_html__( 'API Questions?', 'utm-dot-codes' ),
 								esc_html__( 'Click here for more additional details.', 'utm-dot-codes' )
 							);
@@ -656,7 +656,7 @@ class UtmDotCodes {
 				<p>
 					<?php
 					printf(
-						'%s <a href="https://github.com/asdfdotdev/utm.codes/wiki/Shortener-Integration" target="_blank">%s</a>',
+						'%s <a href="https://github.com/asdfdotdev/utm.codes-WordPress/wiki/Shortener-Integration" target="_blank">%s</a>',
 						esc_html__( 'Adding your own custom link shortener is easy.', 'utm-dot-codes' ),
 						esc_html__( 'Visit our wiki for examples and to find out more.', 'utm-dot-codes' )
 					);
@@ -666,7 +666,6 @@ class UtmDotCodes {
 			</form>
 		</div>
 		<?php
-
 	}
 
 	/**
@@ -707,7 +706,7 @@ class UtmDotCodes {
 					esc_html__( 'Settings', 'utm-dot-codes' )
 				),
 				sprintf(
-					'<a href="https://github.com/asdfdotdev/utm.codes" target="_blank">%s</a>',
+					'<a href="https://github.com/asdfdotdev/utm.codes-WordPress" target="_blank">%s</a>',
 					esc_html__( 'Code', 'utm-dot-codes' )
 				),
 			),
@@ -743,7 +742,7 @@ class UtmDotCodes {
 			if ( ! $valid_post_id ) {
 				add_filter(
 					'redirect_post_location',
-					function( $location ) {
+					function ( $location ) {
 						return add_query_arg( 'utmdc-error', '2', $location );
 					}
 				);
@@ -765,7 +764,7 @@ class UtmDotCodes {
 				$post_template = array();
 
 				array_map(
-					function( $key ) use ( &$post_template ) {
+					function ( $key ) use ( &$post_template ) {
 						if ( isset( $_POST[ self::POST_TYPE . '_' . $key ] ) ) {
 							$post_template[ self::POST_TYPE . '_' . $key ] = sanitize_text_field( wp_unslash( $_POST[ self::POST_TYPE . '_' . $key ] ) );
 						}
@@ -776,7 +775,7 @@ class UtmDotCodes {
 				remove_action( 'save_post', array( &$this, 'save_post' ) );
 
 				array_map(
-					function( $network ) {
+					function ( $network ) {
 						$meta_input = array(
 							self::POST_TYPE . '_source' => $network,
 							self::POST_TYPE . '_medium' => esc_html__( 'social', 'utm-dot-codes' ),
@@ -846,7 +845,6 @@ class UtmDotCodes {
 								false
 							);
 						}
-
 					},
 					$networks
 				);
@@ -859,7 +857,7 @@ class UtmDotCodes {
 			}
 
 			array_map(
-				function( $key ) {
+				function ( $key ) {
 					$field         = self::POST_TYPE . '_' . $key;
 					$post_id       = absint( $_POST['ID'] );
 					$current       = get_post_meta( $post_id, $field, true );
@@ -1027,7 +1025,7 @@ class UtmDotCodes {
 				} else {
 					add_filter(
 						'redirect_post_location',
-						function( $location ) use ( $shortener ) {
+						function ( $location ) use ( $shortener ) {
 							return add_query_arg( 'utmdc-error', $shortener->get_error(), $location );
 						}
 					);
@@ -1042,7 +1040,7 @@ class UtmDotCodes {
 		if ( $error ) {
 			add_filter(
 				'redirect_post_location',
-				function( $location ) {
+				function ( $location ) {
 					return add_query_arg( 'utmdc-error', '1000', $location );
 				}
 			);
@@ -1173,7 +1171,7 @@ class UtmDotCodes {
 
 			$meta_query = array_filter(
 				array_map(
-					function( $filter ) {
+					function ( $filter ) {
 						$filter_name            = self::POST_TYPE . '_' . $filter;
 						$filter_value           = rawurldecode( $this->null_string_check( filter_input( INPUT_GET, $filter_name, FILTER_DEFAULT ) ) );
 						$sanitized_filter_value = sanitize_text_field( wp_unslash( $filter_value ) );
@@ -1216,7 +1214,7 @@ class UtmDotCodes {
 			unset( $filter_options['shorturl'] );
 
 			$markup = array_map(
-				function( $key, $filter ) use ( $wpdb ) {
+				function ( $key, $filter ) use ( $wpdb ) {
 					$cached_key    = self::POST_TYPE . '_options_' . $key;
 					$cached_values = wp_cache_get( $cached_key );
 
@@ -1267,7 +1265,6 @@ class UtmDotCodes {
 						$filter['short_label'],
 						implode( PHP_EOL, $options )
 					);
-
 				},
 				array_keys( $filter_options ),
 				$filter_options
@@ -1283,7 +1280,7 @@ class UtmDotCodes {
 				);
 
 				$term_options = array_map(
-					function( $key, $value ) {
+					function ( $key, $value ) {
 						$label              = '';
 						$active_label_value = filter_input( INPUT_GET, self::POST_TYPE . '_' . $label, FILTER_DEFAULT );
 
@@ -1321,7 +1318,6 @@ class UtmDotCodes {
 				echo implode( PHP_EOL, $markup );
 			}
 		}
-
 	}
 
 	/**
@@ -1490,7 +1486,7 @@ class UtmDotCodes {
 
 			add_filter(
 				'redirect_post_location',
-				function( $location ) {
+				function ( $location ) {
 					return add_query_arg( 'utmdc-error', '1', $location );
 				}
 			);
@@ -1599,7 +1595,7 @@ class UtmDotCodes {
 		 */
 		array_walk(
 			$this->link_elements,
-			function( $element ) {
+			function ( $element ) {
 				wp_cache_delete( self::POST_TYPE . '_options_' . $element['type'] );
 			}
 		);

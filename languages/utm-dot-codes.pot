@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2.
 msgid ""
 msgstr ""
-"Project-Id-Version: utm.codes 1.9.2\n"
+"Project-Id-Version: utm.codes 1.9.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/utm.codes\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-15T14:12:06+00:00\n"
+"POT-Creation-Date: 2026-12-27T15:44:54+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: utm-dot-codes\n"
@@ -184,14 +184,14 @@ msgid "Shorten Completed Link When Saving"
 msgstr ""
 
 #: classes/class-utmdotcodes.php:313
-#: classes/class-utmdotcodes.php:1465
+#: classes/class-utmdotcodes.php:1461
 msgid "Marketing Link"
 msgid_plural "Marketing Links"
 msgstr[0] ""
 msgstr[1] ""
 
 #: classes/class-utmdotcodes.php:322
-#: classes/class-utmdotcodes.php:1078
+#: classes/class-utmdotcodes.php:1076
 msgid "Notes"
 msgstr ""
 
@@ -317,125 +317,125 @@ msgstr ""
 msgid "Adding your own custom link shortener is easy."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:707
+#: classes/class-utmdotcodes.php:706
 msgid "Settings"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:711
+#: classes/class-utmdotcodes.php:710
 msgid "Code"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:762
-#: classes/class-utmdotcodes.php:782
-#: classes/class-utmdotcodes.php:1419
+#: classes/class-utmdotcodes.php:761
+#: classes/class-utmdotcodes.php:781
+#: classes/class-utmdotcodes.php:1415
 msgid "social"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1072
+#: classes/class-utmdotcodes.php:1070
 msgid "Link"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1073
+#: classes/class-utmdotcodes.php:1071
 msgid "Source"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1074
+#: classes/class-utmdotcodes.php:1072
 msgid "Medium"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1075
+#: classes/class-utmdotcodes.php:1073
 msgid "Campaign"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1076
+#: classes/class-utmdotcodes.php:1074
 msgid "Term"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1077
+#: classes/class-utmdotcodes.php:1075
 msgid "Content"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1079
+#: classes/class-utmdotcodes.php:1077
 msgid "Copy Links"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1266
+#: classes/class-utmdotcodes.php:1264
 msgid "Any"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1313
+#: classes/class-utmdotcodes.php:1310
 msgid "Any Label"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1410
+#: classes/class-utmdotcodes.php:1406
 msgctxt "Batch link creation notice, links to settings page with number of active networks"
 msgid "Individual links will be created with unique source for"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1413
+#: classes/class-utmdotcodes.php:1409
 msgid "active"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1414
+#: classes/class-utmdotcodes.php:1410
 msgid "network"
 msgid_plural "networks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: classes/class-utmdotcodes.php:1425
+#: classes/class-utmdotcodes.php:1421
 msgid "Unable to validate url, please check manually."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1426
+#: classes/class-utmdotcodes.php:1422
 msgid "Update Link URL to check status."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1427
+#: classes/class-utmdotcodes.php:1423
 msgid "Link appears invalid, please check before saving."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1428
+#: classes/class-utmdotcodes.php:1424
 msgid "Link appears valid."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1729
+#: classes/class-utmdotcodes.php:1725
 msgid "Save"
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1760
+#: classes/class-utmdotcodes.php:1756
 msgid "Invalid URL format. Replaced with site URL. Please update as needed."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1768
+#: classes/class-utmdotcodes.php:1764
 msgid "Unable to save link. Please try again, your changes were not saved."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1776
+#: classes/class-utmdotcodes.php:1772
 msgid "Invalid URL shortener config."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1786
+#: classes/class-utmdotcodes.php:1782
 msgid "Unable to connect to Bitly API to shorten url. Please try again later."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1792
+#: classes/class-utmdotcodes.php:1788
 msgid "Bitly API responded with unauthorized error. API Key is invalid or rate limit exceeded."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1798
+#: classes/class-utmdotcodes.php:1794
 msgid "Bitly API experienced an error when shortening the link, please try again later."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1808
+#: classes/class-utmdotcodes.php:1804
 msgid "Rebrandly API responded with unauthorized error. API Key is invalid or rate limit exceeded."
 msgstr ""
 
-#: classes/class-utmdotcodes.php:1814
+#: classes/class-utmdotcodes.php:1810
 msgid "Rebrandly API experienced an error when shortening the link, please try again later."
 msgstr ""
 
 #. translators: Placeholder in this string is the minimum WordPress version.
-#: classes/class-utmdotcodesactivation.php:44
+#: classes/class-utmdotcodesactivation.php:43
 #, php-format
 msgctxt "Placeholder is minimum WordPress version."
 msgid "utm.codes plugin requires WordPress %s or newer."

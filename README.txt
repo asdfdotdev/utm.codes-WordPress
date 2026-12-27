@@ -1,11 +1,10 @@
 === utm.codes ===
 Contributors: chrislarrycarl
-Donate link: https://utm.codes/pricing/
 Tags: analytics, utm codes, analytics, google analytics, campaign marketing
 Requires at least: 6.4.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4.0
-Stable tag: 1.9.2
+Stable tag: 1.9.3
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -17,7 +16,7 @@ It's time to ditch the spreadsheets for a better way to create and manage your c
 
 utm.codes turns your WordPress admin into a link building powerhouse by making it easier to create, organize, and use your links.
 
-For more information, videos, and helpful tips [visit the utm.codes website](https://utm.codes).
+For more information and helpful resources [visit the utm.codes website](https://utm.codes).
 
 = Features =
 
@@ -33,10 +32,6 @@ For more information, videos, and helpful tips [visit the utm.codes website](htt
 - Shortener API filter for custom link shortening
 - Supports adding additional custom parameters to links for improved versatility
 - Multi-user access within WordPress to share creation and management responsibilities
-- See your current link count in the admin dashboard "At a Glance"
-- Actively tested with WordPress 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 7.0, and 7.1
-- Actively tested with PHP 7.4, 8.0, 8.1, 8.2, 8.3, and 8.4
-- Actively tested with MySQL 8.0, 8.4
 - 100% Free and Open Source
 
 = Installation =
@@ -49,15 +44,15 @@ Configure your formatting preferences, targeted social networks, link notes, and
 
 = Documentation =
 
-For additional details about installing, configuring, customizing, and using utm.codes [visit our GitHub wiki](https://github.com/asdfdotdev/utm.codes/wiki)
+For additional details about installing, configuring, customizing, and using utm.codes [visit our GitHub wiki](https://github.com/asdfdotdev/utm.codes-WordPress/wiki)
 
 = Development Resources =
 
 utm.codes is built using development code not included in the WordPress.org download because it isn't required for use. This code includes the webpack build used to create our minified CSS and JavaScript as well as PHPUnit tests to ensure support of new WordPress releases.
 
-All source code associated with utm.codes is open source, free to use for any purpose, and released under the GPL v2.0 license. Development code, including instructions for running both the build and tests, is available at the [utm.codes GitHub repository](https://github.com/asdfdotdev/utm.codes).
+All source code associated with utm.codes is open source, free to use for any purpose, and released under the GPL v2.0 license. Development code, including instructions for running both the build and tests, is available at the [utm.codes GitHub repository](https://github.com/asdfdotdev/utm.codes-WordPress).
 
-You can also [browse our build history at GitHub](https://github.com/asdfdotdev/utm.codes/actions).
+You can also [browse our build history at GitHub](https://github.com/asdfdotdev/utm.codes-WordPress/actions).
 
 == Frequently Asked Questions ==
 
@@ -99,11 +94,15 @@ That isn't a question. But thank you.
 
 == Changelog ==
 
+= 1.9.3 =
+- Supports WordPress version 7.2
+- Update GitHub links for new repo
+
 = 1.9.2 =
 - Supports WordPress versions 6.9, 7.0, 7.1
 - Increased stated minimum requirements for WordPress, PHP, and MySQL
 
-Note: While there haven't been compatibility breaking changes introduced in this release minimum versions have been updated to reflect the versions that are being actively tested. See the utm.codes GitHub repo actions for complete active test details.
+Note: While there haven't been compatibility breaking changes introduced in this release minimum versions have been updated to reflect the versions that are being actively tested. See the utm.codes-WordPress GitHub repo actions for complete active test details.
 
 = 1.9.1 =
 - Change usage of wp_remote_get() to wp_safe_remote_get()

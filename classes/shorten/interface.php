@@ -11,7 +11,6 @@ namespace UtmDotCodes;
  * Interface Shorten.
  */
 interface Shorten {
-
 	/**
 	 * Shortener method for the class.
 	 *
@@ -36,5 +35,4 @@ interface Shorten {
 	 * @return mixed
 	 */
 	public function get_error();
-
 }
