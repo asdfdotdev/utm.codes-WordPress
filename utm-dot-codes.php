@@ -26,9 +26,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'UTMDC_VERSION', '1.9.2' );
-define( 'UTMDC_MINIMUM_WP_VERSION', '5.1.0' );
-define( 'UTMDC_MINIMUM_PHP_VERSION', '7.1.0' );
+define( 'UTMDC_VERSION', '1.9.3' );
+define( 'UTMDC_MINIMUM_WP_VERSION', '6.4.0' );
+define( 'UTMDC_MINIMUM_PHP_VERSION', '7.4.0' );
 define( 'UTMDC_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'UTMDC_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'UTMDC_PLUGIN_FILE', plugin_basename( __FILE__ ) );
